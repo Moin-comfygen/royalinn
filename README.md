@@ -1,7 +1,12 @@
-# Royal Inn Luxury Hotel & Suites
+# Royal Inn — Luxury Hotel Showcase
 
-Luxury multipage hotel concept website. Run `npm run build` to extract the deployment bundle into `public/`, then serve `public` as a static website.
+A high-end multipage static website for a luxury-hospitality client presentation.
 
-Includes cinematic hero film, six room categories, four stay packages, hotel booking-platform slider, responsive light/dark themes, and local-only demo reservation and enquiry forms.
+## Pages
+Home, Suites, Amenities, About Us, Testimonials and Contact.
 
-**Note:** Pricing, properties, availability, testimonial identities, booking partner links, and amenity information require client approval before public commercial use. Images are concept visuals used to demonstrate the website design.
+## Features
+Cinematic locally hosted H1 video, six room types, four curated packages, listing platform slider, light/dark themes, responsive layouts, room-cost estimator, and local-only demonstration contact and booking flows.
+
+## Before launching for real bookings
+Replace sample rates, packages, venue details and branding with confirmed hotel details; obtain permission for listing logos; add verified property-specific booking URLs. Connect a booking backend, payment gateway, availability service and email handling. Current forms only store demo requests in the visitor's browser. Hotel images are concept renderings for design presentation; verify visual accuracy before public marketing use.
