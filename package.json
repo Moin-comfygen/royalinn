@@ -1,1 +1,1 @@
-{"name":"royal-inn-luxury","version":"1.0.0","private":true,"scripts":{"build":"mkdir -p public && unzip -oq site.zip -d public"}}
+{"name":"royal-inn-luxury","version":"2.0.0","private":true,"scripts":{"build":"mkdir -p public && cp -f *.html *.css *.js public/ && cp -r assets public/"}}
