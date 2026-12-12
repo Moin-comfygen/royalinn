@@ -1,0 +1,1 @@
+{"name":"royal-inn-luxury","version":"1.0.0","private":true,"scripts":{"build":"mkdir -p public && unzip -oq site.zip -d public"}}

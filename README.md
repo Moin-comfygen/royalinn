@@ -1,5 +1,7 @@
 # Royal Inn Luxury Hotel & Suites
 
-Premium multipage hotel website with video hero, six room types, four stay packages, booking platform carousel, light/dark mode, and interactive concept booking flow.
+Luxury multipage hotel concept website. Run `npm run build` to extract the deployment bundle into `public/`, then serve `public` as a static website.
 
-Prototype pricing and hotel details must be approved before real-world publication.
+Includes cinematic hero film, six room categories, four stay packages, hotel booking-platform slider, responsive light/dark themes, and local-only demo reservation and enquiry forms.
+
+**Note:** Pricing, properties, availability, testimonial identities, booking partner links, and amenity information require client approval before public commercial use. Images are concept visuals used to demonstrate the website design.
